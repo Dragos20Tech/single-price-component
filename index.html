@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="css/style.css" rel="stylesheet" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon-32x32.png" />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Single Price Grid Component</title>
+  </head>
+  <body class="bg-teal-100">
+    <!-- Global Container -->
+    <div class="grid items-center justify-center min-h-screen">
+      <!-- Card Container -->
+      <div class="max-w-[21rem] bg-white grid rounded-lg shadow-lg my-20 md:grid-cols-2 md:max-w-2xl md:my-0">
+        <!-- First Row -->
+        <div class="p-6 rounded-lg md:col-span-2 md:p-10">
+          <h1 class="text-2xl text-teal-500 font-bold mb-5 md:text-3xl">Join our community</h1>
+          <p class="text-blueGreen font-bold mb-3">
+            30-day, hassle-free money back guarantee
+          </p>
+          <!-- For mobile screens -->
+          <p class="text-sm text-gray-500 md:hidden">
+            Gain access to our full library of tutorials along with expert code
+            reviews. Perfect for any developers who are serious about honing their
+            skills.
+          </p>
+          <!-- For medium and larger screens -->
+          <p class="hidden text-gray-500 md:block">
+            Gain access to our full library of tutorials along with expert code
+            reviews.
+          </p>
+          <p class="hidden text-gray-500 md:block">
+            Perfect for any developers who are serious about honing their
+            skills.
+          </p>
+        </div>
+        <!-- Second Row -->
+        <div class="bg-teal-500 p-6 text-white md:rounded-bl-lg md:p-10">
+          <h2 class="text-xl font-bold mb-4">Monthly Subscription</h2>
+          <p class="flex items-center gap-3 mb-1.5">
+            <span class="text-4xl font-bold">$29</span> <span class="text-gray-300">per month</span>
+          </p>
+          <p class="mb-6">
+            Full access for less than $1 a day
+          </p>
+          <button
+            class="bg-blueGreen text-white w-full py-3 rounded shadow-xl font-bold hover:bg-teal-900 transition duration-300"
+          >
+            Sign Up
+          </button>
+        </div>
+        <!-- Third Row -->
+        <div class="bg-teal-500/70 p-6 text-white rounded-b-lg md:rounded-none md:rounded-br-lg md:p-10">
+          <h2 class="text-xl font-bold mb-4">Why Us</h2>
+          <ul class="list-none list-inside font-light">
+            <li>Tutorials by industry experts</li>
+            <li>Peer &amp; expert code review</li>
+            <li>Coding exercises</li>
+            <li>Access to our GitHub repos</li>
+            <li>Community forum</li>
+            <li>Flashcard decks</li>
+            <li>New videos every week</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
